@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://krae.studio</loc><priority>1.0</priority></url>
+  <url><loc>https://krae.studio/records</loc><priority>0.9</priority></url>
+  <url><loc>https://krae.studio/records/ecos-del-travertino</loc><priority>0.8</priority></url>
+  <url><loc>https://krae.studio/records/fragmentos-del-silencio</loc><priority>0.8</priority></url>
+  <url><loc>https://krae.studio/records/territorio-sonoro</loc><priority>0.8</priority></url>
+  <url><loc>https://krae.studio/experiences</loc><priority>0.8</priority></url>
+  <url><loc>https://krae.studio/experiences/uspallata-field-research</loc><priority>0.7</priority></url>
+  <url><loc>https://krae.studio/archive</loc><priority>0.7</priority></url>
+  <url><loc>https://krae.studio/lab</loc><priority>0.6</priority></url>
+  <url><loc>https://krae.studio/community</loc><priority>0.6</priority></url>
+  <url><loc>https://krae.studio/about</loc><priority>0.5</priority></url>
+  <url><loc>https://krae.studio/contact</loc><priority>0.4</priority></url>
+</urlset>
